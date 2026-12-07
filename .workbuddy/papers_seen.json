@@ -1,6 +1,6 @@
 {
   "_comment": "已推送论文的 arXiv ID 清单。每周任务先读此文件，只推送不在列表中的新论文；发送成功后追加。",
-  "_updated": "2026-11-30",
+  "_updated": "2026-12-07",
   "seen": [
     {
       "arxiv_id": "2605.15195",
@@ -461,6 +461,46 @@
       "arxiv_id": "2611.33591",
       "title": "VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors",
       "pushed_at": "2026-11-30"
+    },
+    {
+      "arxiv_id": "2612.02440",
+      "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04905",
+      "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04098",
+      "title": "U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06201",
+      "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04781",
+      "title": "AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06591",
+      "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data",
+      "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06914",
+      "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
+      "pushed_at": "2026-12-07"
     }
   ],
   "_runs": [
@@ -474,6 +514,7 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
   ]
 }
