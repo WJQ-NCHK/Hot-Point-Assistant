@@ -1,6 +1,6 @@
 {
   "_comment": "已推送论文的 arXiv ID 清单。每周任务先读此文件，只推送不在列表中的新论文；发送成功后追加。",
-  "_updated": "2026-12-07",
+  "_updated": "2026-12-14",
   "seen": [
     {
       "arxiv_id": "2605.15195",
@@ -501,6 +501,51 @@
       "arxiv_id": "2612.06914",
       "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
       "pushed_at": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.12474",
+      "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.10865",
+      "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18375",
+      "title": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.10951",
+      "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.17335",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.16782",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.12494",
+      "title": "Looped Foundation Transformer for Video Geometry",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.15485",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "pushed_at": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.16999",
+      "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "pushed_at": "2026-12-14"
     }
   ],
   "_runs": [
@@ -515,6 +560,7 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
   ]
 }
